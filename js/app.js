@@ -29,16 +29,3 @@ function init() {
 init();
 
 setInterval(init, 7000);
-
-// matem.html
-document.addEventListener("DOMContentLoaded", () => {
-  const startBtn = document.querySelector("button");
-  console.log("Button topildimi?", startBtn);
-
-  if (startBtn) {
-    startBtn.addEventListener("click", () => {
-      console.log("Tugma bosildi!");
-      window.location.href = "./pages/matem.html";
-    });
-  }
-});
